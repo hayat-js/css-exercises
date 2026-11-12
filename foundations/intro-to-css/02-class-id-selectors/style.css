@@ -2,14 +2,14 @@
     background-color: #FFCCCB;
     font-family: 'verdana', 'DejaVu Sans', 'sans-serif';
 }
-.second {
+#second {
     color: blue;
     font-size: 36px;
 }
-.odd#font {
+.odd.font {
     font-size: 24px;
 }
-.fourth {
+#fourth {
     background-color: rgb(65, 214, 65);
     font-size: 24px;
     font-weight: bold;
