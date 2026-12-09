@@ -16,6 +16,7 @@ button {
   border: none;
   border-radius: 8px;
   background: #eee;
+  padding: 4px 8px;
 }
 
 input {
@@ -23,4 +24,49 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: rgba(0, 0, 0, 0.6);
+  text-decoration: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 18px 0px 18px;
+}
+.left-links {
+  display: flex;
+  gap: 12px;
+  padding-left: 0;
+}
+.right-links {
+  display: flex;
+  gap: 12px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 18px 0px 18px;
+  background-color: rgb(230, 230, 230);
 }
